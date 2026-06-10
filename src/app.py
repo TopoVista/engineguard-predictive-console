@@ -334,7 +334,7 @@ def main() -> None:
             2. Add secret: `HF_TOKEN` with your Hugging Face token
             3. Restart the Space
             
-            Get token from: https://huggingface.co/settings/tokens
+            Generate the token from your model-hosting provider settings.
             """)
             st.stop()
         
