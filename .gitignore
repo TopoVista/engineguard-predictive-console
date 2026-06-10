@@ -37,6 +37,7 @@ mlruns/
 # OS
 .DS_Store
 Thumbs.db
+.vercel
 
 # Logs
 *.log
