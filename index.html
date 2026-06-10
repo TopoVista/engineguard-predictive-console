@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EngineGuard Predictive Console</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            color: #102223;
+            background: linear-gradient(135deg, #eef7f3 0%, #d7ebe3 48%, #f8f1df 100%);
+        }
+        main {
+            width: min(1080px, calc(100% - 32px));
+            min-height: 100vh;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 34px;
+            align-items: center;
+        }
+        .eyebrow {
+            color: #0f5f64;
+            font-size: 0.78rem;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+        h1 {
+            margin: 12px 0 16px;
+            font-size: clamp(2.1rem, 6vw, 4.4rem);
+            line-height: 1;
+        }
+        p {
+            max-width: 620px;
+            color: #445757;
+            font-size: 1.06rem;
+            line-height: 1.7;
+        }
+        .console {
+            border-radius: 8px;
+            border: 1px solid rgba(16, 34, 35, 0.1);
+            background: rgba(255, 255, 255, 0.8);
+            padding: 24px;
+            box-shadow: 0 18px 45px rgba(29, 68, 61, 0.14);
+        }
+        .meter {
+            margin: 22px 0;
+        }
+        .bar {
+            height: 12px;
+            border-radius: 999px;
+            background: #d8e5df;
+            overflow: hidden;
+        }
+        .fill {
+            height: 100%;
+            width: 68%;
+            background: linear-gradient(90deg, #0f5f64, #2f7d68);
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+        .tile {
+            min-height: 82px;
+            padding: 14px;
+            border-radius: 8px;
+            background: #f8fbf9;
+            border: 1px solid rgba(16, 34, 35, 0.08);
+        }
+        .tile strong {
+            display: block;
+            margin-top: 8px;
+            color: #0f5f64;
+            font-size: 1.35rem;
+        }
+        @media (max-width: 800px) {
+            main {
+                grid-template-columns: 1fr;
+                align-content: center;
+                padding: 48px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <section>
+            <div class="eyebrow">Predictive maintenance</div>
+            <h1>EngineGuard Predictive Console</h1>
+            <p>
+                A machine learning workspace for monitoring engine sensor readings, estimating fault risk,
+                and supporting maintenance decisions with a Streamlit analysis interface.
+            </p>
+        </section>
+        <aside class="console" aria-label="Engine health preview">
+            <strong>Sample risk score</strong>
+            <div class="meter">
+                <div class="bar"><div class="fill"></div></div>
+            </div>
+            <div class="grid">
+                <div class="tile">Model task<strong>Classification</strong></div>
+                <div class="tile">Signals<strong>6 sensors</strong></div>
+                <div class="tile">Runtime<strong>Streamlit</strong></div>
+                <div class="tile">Artifacts<strong>MLflow</strong></div>
+            </div>
+        </aside>
+    </main>
+</body>
+</html>
